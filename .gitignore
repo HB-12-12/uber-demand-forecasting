@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+uber-raw-data-apr14.csv
